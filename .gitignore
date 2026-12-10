@@ -4,3 +4,4 @@ __pycache__/
 *.rep/
 *.gpr
 *.lock
+/ghidra_projects
